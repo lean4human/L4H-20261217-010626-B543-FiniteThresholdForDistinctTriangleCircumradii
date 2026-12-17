@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-010626-B543-FiniteThresholdForDistinctTriangleCircumradii",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "cc455f0216b8d3443fa0baecda7e3041b02d0a043f2859ef0f51307578d19583",
+      "source": {
+        "revision": "25d1721f11183e2ed2f710302f025ab27b9af1b1",
+        "path": "README.md",
+        "sha256": "fdf113fed1064950b9df0f7f06d0aa6981f2e507529d019ac50f72a704a240d2",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Printed p. 3 (PDF page 2), the paragraph beginning “Finally I state a problem of a slightly different character.” General position is defined in the last paragraph of printed p. 2.",
+        "prior_credit": "Paul Erdős posed the existence question in 1975 and gave an argument in 1978. Leonardo Martínez and Edgardo Roldán-Pensado identified a gap in that argument and proved a polynomial upper bound under a weaker general-position condition in Theorem 1.1 of their 2015 paper. That theorem gives an affirmative answer to the 1975 question."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every positive integer $k$, does there exist a natural number $n$ such that every set $X$ of $n$ points in the Euclidean plane in general position contains a subset $Y$ of $k$ points whose $\\binom{k}{3}$ unordered triples have pairwise distinct circumradii?",
+          "title": "Erdős’s finite threshold for triangles with pairwise distinct circumradii",
+          "value": "A formal statement fixes the general-position conditions and requires pairwise comparison across every triangle in the selected subset. It gives a precise Lean target for verifying the known existence result."
+        },
+        "zh": {
+          "statement": "对每个正整数 $k$，是否存在一个自然数 $n$，使任意由 $n$ 个处于一般位置的欧氏平面点组成的点集 $X$ 都含有一个恰有 $k$ 个点的子集 $Y$，且 $Y$ 的全部 $\\binom{k}{3}$ 个无序三元组所确定的外接圆半径两两不同？",
+          "title": "Erdős 关于三角形外接圆半径两两不同的有限阈值问题",
+          "value": "形式化明确了一般位置的两个条件，并要求比较所选子集中每个三角形的外接圆半径，为验证已知的存在性结果提供精确的 Lean 目标。"
+        }
+      }
+    }
+  }
 }
